@@ -1,6 +1,6 @@
 # Forum question classification
 
-I built a TensorFlow model to flag inappropriate forum questions. It identified 74% of inappropriate questions in validation, with 48% precision.
+I built a model to flag inappropriate forum questions. It caught 74% of inappropriate posts in a validation set of 104,490 questions.
 
 [View the project on my website](https://www.kshitijdesai.com/projects/kaggle-hackathons)
 
